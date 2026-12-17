@@ -13,7 +13,7 @@ nostrip=yes
 
 do_extract() {
     mkdir -p ${DESTDIR}
-    ar x ${XBPS_SRCDISTDIR}/${pkgname}-2026.7-beta1/MullvadVPN-2026.7-beta1_amd64.deb
+    ar x ${XBPS_SRCDISTDIR}/${pkgname}-2026.7beta1/MullvadVPN-2026.7-beta1_amd64.deb
 }
 
 do_install() {
