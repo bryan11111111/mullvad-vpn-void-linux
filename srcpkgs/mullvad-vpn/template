@@ -1,19 +1,19 @@
 # Template file for 'mullvad-vpn'
 pkgname=mullvad-vpn
-version=2026.5
+version=2026.7beta1
 revision=1
 only_for_archs="x86_64"
 short_desc="VPN client software for the Mullvad VPN service"
 hostmakedepends="tar xz"
 license="GPL-3.0"
 homepage="https://github.com/mullvad/mullvadvpn-app"
-distfiles="https://github.com/mullvad/mullvadvpn-app/releases/download/${version}/MullvadVPN-${version}_amd64.deb"
+distfiles="https://github.com/mullvad/mullvadvpn-app/releases/download/2026.7-beta1/MullvadVPN-2026.7-beta1_amd64.deb"
 checksum=99c09c2309ad34cba03f018608dcba190436179e63de7f1eb95492e9427e72a9
 nostrip=yes
 
 do_extract() {
     mkdir -p ${DESTDIR}
-    ar x ${XBPS_SRCDISTDIR}/${pkgname}-${version}/MullvadVPN-${version}_amd64.deb
+    ar x ${XBPS_SRCDISTDIR}/${pkgname}-2026.7-beta1/MullvadVPN-2026.7-beta1_amd64.deb
 }
 
 do_install() {
