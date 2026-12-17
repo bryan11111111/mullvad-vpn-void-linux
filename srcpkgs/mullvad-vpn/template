@@ -8,7 +8,7 @@ hostmakedepends="tar xz"
 license="GPL-3.0"
 homepage="https://github.com/mullvad/mullvadvpn-app"
 distfiles="https://github.com/mullvad/mullvadvpn-app/releases/download/2026.7-beta1/MullvadVPN-2026.7-beta1_amd64.deb"
-checksum=99c09c2309ad34cba03f018608dcba190436179e63de7f1eb95492e9427e72a9
+checksum=c40172fc76b5febf0c8f87920b31a8587e37a48554a3cd3e75add3c8b17143b3
 nostrip=yes
 
 do_extract() {
